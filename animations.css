@@ -1,0 +1,5 @@
+/* small animation helpers */
+.fade-in{opacity:0;transform:translateY(12px);animation:fadeIn .7s forwards}
+@keyframes fadeIn{to{opacity:1;transform:none}}
+.slide-in-left{opacity:0;transform:translateX(-20px);animation:slideInLeft .7s forwards}
+@keyframes slideInLeft{to{opacity:1;transform:none}}
